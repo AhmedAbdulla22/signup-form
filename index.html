@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Form</title>
+    <link rel="stylesheet" href="/style/index.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="side-image">
+            <img id="background-image" src="asset/image/levi-meir-clancy-KnOTEk5D0TM-unsplash.jpg" alt="kurdistan mountains">
+            <div class="logo-container">
+                <img src="asset/image/odin-lined.png" width="50" alt="TOP logo">
+                <h1 id="logo-name">ODIN</h1>
+            </div>
+            <p id="author">photo by this <a href="https://unsplash.com/@levimeirclancy">levi meir clancy</a> from <a href="https://unsplash.com/">unsplash</a></p>
+        </div>
+
+        <div class="form-content">
+            <form action="#">
+                <div class="description">
+                    <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                    Sign up <em>now</em> to get started.</p>
+                    <p>You <em>know</em> you want to.</p>
+                </div>
+        
+                <div class="form">
+                    <p>Let's Do This!</p>
+                    <div class="input-row">
+                        <div class="input-container">
+                            <label for="firstname">First Name:</label>
+                            <input type="text" name="firstname" required>
+                        </div>
+                        <div class="input-container">
+                            <label for="lastname">Last Name:</label>
+                            <input type="text" name="lastname" required>
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-container">
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" required>
+                        </div>
+                        <div class="input-container">
+                            <label for="number">Number:</label>
+                            <input type="number" name="number" required>
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-container">
+                            <label for="password">Password:</label>
+                            <input 
+                            class="password-input" 
+                            type="password" name="password" required>
+                        </div>
+                        <div class="input-container">
+                            <label for="confirm_password">Confirm Password:</label>
+                            <input
+                            class="confirm-password-input" type="password" name="confirm_password" required>
+                        </div>
+                    </div>
+                </div>
+        
+                <div>
+                    <button id="submit-button" type="submit">Create Account</button>
+                    <p class="confirmation-question">Already have an account? <a href="#">Log in</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    
+    <script src="script/index.js"></script>
+</body>
+</html>
